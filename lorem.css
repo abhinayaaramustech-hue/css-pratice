@@ -1,0 +1,45 @@
+
+body {
+    background-color: lightgray;
+}
+
+.container {
+    background-color: white;
+    width: 550px;
+    height: 450px;
+    margin: 30px auto;
+    position: relative;
+}
+
+.box {
+    width: 300px;
+    height: 300px;
+    padding: 15px;
+    border: 1px solid black;
+    position: absolute;
+}
+
+.box1 {
+    background-color: #adddd7;
+    top: 10px;
+    left: 40px;
+}
+
+.box2 {
+    background-color: orangered;
+    top: 50px;
+    left: 115px;
+}
+
+.box3 {
+    background-color: #45df00;
+    top: 100px;
+    left: 150px;
+    text-align: center;
+}
+
+.box img {
+    width: 90px;
+    height: 90px;
+    margin-top: 10px;
+}

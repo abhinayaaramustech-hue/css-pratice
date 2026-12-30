@@ -1,0 +1,68 @@
+
+body {
+    background-color: #222;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 10px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    background-color: black;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.top-section {
+    background-image: url("https://media.istockphoto.com/id/1352616608/video/4k-futuristic-neon-ultraviolet-fluorescent-light-turning-pyramid-shape-loopable-animation.jpg?s=640x640&k=20&c=HnoJSsHu4wBaIDbdGStgCVKVMv7iJUlQp1d8hSOs73Y=");
+    background-size: cover;
+    background-position: center;
+    
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    min-height: 150px;
+}
+
+.top-section p {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.top-section h2 {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    padding: 10px;
+}
+
+.bottom-section {
+    background-color: black;
+    color: white;
+    padding: 30px;
+    border-top: 5px solid white;
+}
+
+.bottom-section h2 {
+    font-size: 20px;
+    font-style: italic;
+    letter-spacing: 5px;
+    word-spacing: 5px;
+    text-decoration: underline;
+    text-shadow: 2px 2px 3px purple;
+}
+
+.bottom-section p {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.bottom-section ol {
+    font-family: Georgia, serif;
+    font-size: 12px;
+    line-height: 2;
+    text-align: center;
+}

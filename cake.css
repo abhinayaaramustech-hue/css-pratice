@@ -1,0 +1,44 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 20px;
+}
+
+.container {
+    background-color: white;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.description {
+    color: navy;
+    font-size: 18px;
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+.cake-card {
+    width: 165px;
+    height: 265px;
+    border: 1px solid gray;
+    overflow-y: auto;
+    border-radius: 5px;
+}
+
+.cake-card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+}
+
+.cake-card h3 {
+    text-align: center;
+    font-size: 14px;
+}
+
+.cake-card p {
+    font-size: 11px;
+    padding: 5px;
+}

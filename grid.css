@@ -1,0 +1,47 @@
+
+body {
+    background-color: #222;
+    font-family: Georgia;
+    margin: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 90%;
+    margin: auto;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 16px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 140px);
+    justify-content: center;
+       row-gap: 0px;
+}
+
+.card {
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 5px;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 16px;
+}
+
+.card p {
+    font-size: 9px;
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
